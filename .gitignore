@@ -3,3 +3,4 @@ node_modules/
 *.bak
 data/*.tmp.json
 data/db.json
+.env
